@@ -77,22 +77,22 @@
   },
   "folkpatch": {
     "source_repository": "LyraVoid/FolkPatch",
-    "source_release_id": 429247963,
-    "source_tag": "115404",
-    "source_published_at": "2026-10-30T16:24:35Z",
-    "synced_at": "2026-10-30T21:59:32.233948+00:00",
+    "source_release_id": 467959767,
+    "source_tag": "115465",
+    "source_published_at": "2026-12-03T15:37:58Z",
+    "synced_at": "2026-12-04T07:35:11.834454+00:00",
     "assets": [
       {
-        "source_asset_id": 692684648,
-        "filename": "FolkPatch_115404_0f3f42ba_on_main-release.apk",
-        "original_filename": "FolkPatch_115404_0f3f42ba_on_main-release.apk",
-        "sha256": "1d29c147443ce0986e3d9f5241f9d377dc1e9c7a60ea51c165737748c5302d2f",
-        "file_size": 17378611,
+        "source_asset_id": 827816956,
+        "filename": "FolkPatch_115465_c458d7e1_on_main-release.apk",
+        "original_filename": "FolkPatch_115465_c458d7e1_on_main-release.apk",
+        "sha256": "7e9ed128ba9617b6cb50498832d15733cb87df3023eab6b6919830307e7be259",
+        "file_size": 18826498,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "folkpatch-115404",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/folkpatch-115404"
+    "mirror_release_tag": "folkpatch-115465",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/folkpatch-115465"
   },
   "kernelsu-next": {
     "source_repository": "KernelSU-Next/KernelSU-Next",
@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-03T06:28:04.930264+00:00",
+    "synced_at": "2026-12-04T07:35:22.012050+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
@@ -551,22 +551,22 @@
   },
   "komodo-build-props": {
     "source_repository": "Elcapitanoe/Komodo-Build-Prop",
-    "source_release_id": 443738829,
-    "source_tag": "v26.1113",
-    "source_published_at": "2026-11-13T02:20:10Z",
-    "synced_at": "2026-11-13T05:29:33.336431+00:00",
+    "source_release_id": 467445692,
+    "source_tag": "v26.1203",
+    "source_published_at": "2026-12-03T08:30:20Z",
+    "synced_at": "2026-12-04T07:35:26.718107+00:00",
     "assets": [
       {
-        "source_asset_id": 741933249,
-        "filename": "Komodo_beta_DP11.261030.003.zip",
-        "original_filename": "Komodo_beta_DP11.261030.003.zip",
-        "sha256": "1e0ff8add69c45736bf921f9c271774dbf4f7f8eee6ee06be3e6dc7a8f9a26e6",
-        "file_size": 70966,
+        "source_asset_id": 826278766,
+        "filename": "Komodo_beta_DP11.261109.008.zip",
+        "original_filename": "Komodo_beta_DP11.261109.008.zip",
+        "sha256": "8b61eb62ef6134a62e8d0e0be9c00ddb756a1124161c6caabe7b0bd825cc4eb7",
+        "file_size": 70960,
         "architecture": "universal"
       }
     ],
-    "mirror_release_tag": "komodo-build-props-v26.1113",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/komodo-build-props-v26.1113"
+    "mirror_release_tag": "komodo-build-props-v26.1203",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/komodo-build-props-v26.1203"
   },
   "nohello": {
     "source_repository": "MhmRdd/NoHello",
