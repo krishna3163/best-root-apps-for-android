@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-05T06:28:06.608317+00:00",
+    "synced_at": "2026-12-05T19:58:18.318045+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
@@ -551,22 +551,22 @@
   },
   "komodo-build-props": {
     "source_repository": "Elcapitanoe/Komodo-Build-Prop",
-    "source_release_id": 467445692,
-    "source_tag": "v26.1203",
-    "source_published_at": "2026-12-03T08:30:20Z",
-    "synced_at": "2026-12-04T07:35:26.718107+00:00",
+    "source_release_id": 470323937,
+    "source_tag": "v26.1205",
+    "source_published_at": "2026-12-05T12:58:13Z",
+    "synced_at": "2026-12-05T19:58:22.979058+00:00",
     "assets": [
       {
-        "source_asset_id": 826278766,
-        "filename": "Komodo_beta_DP11.261109.008.zip",
-        "original_filename": "Komodo_beta_DP11.261109.008.zip",
-        "sha256": "8b61eb62ef6134a62e8d0e0be9c00ddb756a1124161c6caabe7b0bd825cc4eb7",
-        "file_size": 70960,
+        "source_asset_id": 836698765,
+        "filename": "Komodo_beta_DP21.261120.006.zip",
+        "original_filename": "Komodo_beta_DP21.261120.006.zip",
+        "sha256": "fc064868cef842c92f6389f34666ccea2fc8f8fda48fb200d139bc5a24215ed7",
+        "file_size": 70966,
         "architecture": "universal"
       }
     ],
-    "mirror_release_tag": "komodo-build-props-v26.1203",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/komodo-build-props-v26.1203"
+    "mirror_release_tag": "komodo-build-props-v26.1205",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/komodo-build-props-v26.1205"
   },
   "nohello": {
     "source_repository": "MhmRdd/NoHello",
