@@ -58,22 +58,22 @@
   },
   "apatch": {
     "source_repository": "bmax121/APatch",
-    "source_release_id": 463066615,
-    "source_tag": "11289",
-    "source_published_at": "2026-11-30T08:06:09Z",
-    "synced_at": "2026-12-01T01:18:19.833976+00:00",
+    "source_release_id": 475715959,
+    "source_tag": "11307",
+    "source_published_at": "2026-12-09T19:33:42Z",
+    "synced_at": "2026-12-09T20:06:47.288134+00:00",
     "assets": [
       {
-        "source_asset_id": 811732644,
-        "filename": "APatch_11289_e5b8618_HEAD-release-signed.apk",
-        "original_filename": "APatch_11289_e5b8618_HEAD-release-signed.apk",
-        "sha256": "2e5804eaa4c7d90172fc0daedc313175935c13e7047eab09d7ce007cfde470b7",
-        "file_size": 6458460,
+        "source_asset_id": 856919917,
+        "filename": "APatch_11307_6ccd02f_HEAD-release-signed.apk",
+        "original_filename": "APatch_11307_6ccd02f_HEAD-release-signed.apk",
+        "sha256": "ebe74d0c404d438bae4a3195708463ec70e9e4e54450b51a991cc9e735e57be5",
+        "file_size": 7415690,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "apatch-11289",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/apatch-11289"
+    "mirror_release_tag": "apatch-11307",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/apatch-11307"
   },
   "folkpatch": {
     "source_repository": "LyraVoid/FolkPatch",
@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-09T03:21:34.903461+00:00",
+    "synced_at": "2026-12-09T20:06:57.290286+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
