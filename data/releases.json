@@ -39,22 +39,22 @@
   },
   "kernelsu": {
     "source_repository": "tiann/KernelSU",
-    "source_release_id": 411056925,
-    "source_tag": "v3.3.1",
-    "source_published_at": "2026-10-12T22:52:06Z",
-    "synced_at": "2026-10-13T00:14:54.451731+00:00",
+    "source_release_id": 479399600,
+    "source_tag": "v3.3.2",
+    "source_published_at": "2026-12-12T11:05:56Z",
+    "synced_at": "2026-12-12T21:43:11.210769+00:00",
     "assets": [
       {
-        "source_asset_id": 635227183,
-        "filename": "KernelSU_v3.3.1_32680-release.apk",
-        "original_filename": "KernelSU_v3.3.1_32680-release.apk",
-        "sha256": "b4a059ace71de2fa65cc7f12b1c58d55fc23ab25e057ee4230ce779742abe450",
-        "file_size": 13637206,
+        "source_asset_id": 869780169,
+        "filename": "KernelSU_v3.3.2_32767-release.apk",
+        "original_filename": "KernelSU_v3.3.2_32767-release.apk",
+        "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790",
+        "file_size": 14877611,
         "architecture": "arm64-v8a, riscv64, x86_64"
       }
     ],
-    "mirror_release_tag": "kernelsu-v3.3.1",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/kernelsu-v3.3.1"
+    "mirror_release_tag": "kernelsu-v3.3.2",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/kernelsu-v3.3.2"
   },
   "apatch": {
     "source_repository": "bmax121/APatch",
@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-12T05:19:24.066785+00:00",
+    "synced_at": "2026-12-12T21:43:19.290027+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
