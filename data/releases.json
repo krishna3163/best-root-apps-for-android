@@ -166,30 +166,30 @@
   },
   "mmrl": {
     "source_repository": "DerGoogler/MMRL",
-    "source_release_id": 294473037,
-    "source_tag": "v34296",
-    "source_published_at": "2026-03-08T22:24:34Z",
-    "synced_at": "2026-08-22T12:41:20.397069+00:00",
+    "source_release_id": 480490242,
+    "source_tag": "v34412",
+    "source_published_at": "2026-12-13T14:22:14Z",
+    "synced_at": "2026-12-14T07:25:25.732809+00:00",
     "assets": [
       {
-        "source_asset_id": 369665648,
-        "filename": "MMRL-v34296-release-official.apk",
-        "original_filename": "MMRL-v34296-release-official.apk",
-        "sha256": "ec259dae03336bd93b97c52198a4a6ab3ac8de8f76fa50b36522b569eb00dd3b",
-        "file_size": 7493186,
-        "architecture": "arm64-v8a, armeabi, armeabi-v7a, mips, mips64, x86, x86_64"
+        "source_asset_id": 874922592,
+        "filename": "MMRL-v34412-release-official.apk",
+        "original_filename": "MMRL-v34412-release-official.apk",
+        "sha256": "d635cc3d92b03e710a9105ef6d80d9632b8965aaee181cfd5aa99390a9829441",
+        "file_size": 5351578,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 369665652,
-        "filename": "MMRL-v34296-release-spoofed.apk",
-        "original_filename": "MMRL-v34296-release-spoofed.apk",
-        "sha256": "48a2036cdf4f865907db9db2894625dcf23b2e9955b9b86e866fa38305cee3bd",
-        "file_size": 7493354,
-        "architecture": "arm64-v8a, armeabi, armeabi-v7a, mips, mips64, x86, x86_64"
+        "source_asset_id": 874922708,
+        "filename": "MMRL-v34412-release-spoofed.apk",
+        "original_filename": "MMRL-v34412-release-spoofed.apk",
+        "sha256": "34bfc8f408e6030f7b66f49c81d4d09f5cc33b9fcfb63eb44d08c0ae934ead66",
+        "file_size": 5351722,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "mmrl-v34296",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/mmrl-v34296"
+    "mirror_release_tag": "mmrl-v34412",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/mmrl-v34412"
   },
   "kpatch-next-module": {
     "source_repository": "KernelSU-Next/KPatch-Next-Module",
@@ -402,22 +402,22 @@
   },
   "brene": {
     "source_repository": "rrr333nnn333/BRENE",
-    "source_release_id": 454895589,
-    "source_tag": "v0.0.77",
-    "source_published_at": "2026-11-23T01:40:21Z",
-    "synced_at": "2026-11-23T06:12:25.302440+00:00",
+    "source_release_id": 481056032,
+    "source_tag": "v0.0.78",
+    "source_published_at": "2026-12-14T03:13:20Z",
+    "synced_at": "2026-12-14T07:25:32.220167+00:00",
     "assets": [
       {
-        "source_asset_id": 781115204,
-        "filename": "BRENE-v0.0.77.zip",
-        "original_filename": "BRENE-v0.0.77.zip",
-        "sha256": "e6b1383bb1324c8a88be4e4bdf1abd1f05f45c8d9fe913e19443c1f7cfb0a47e",
-        "file_size": 123997,
+        "source_asset_id": 877577811,
+        "filename": "BRENE-v0.0.78.zip",
+        "original_filename": "BRENE-v0.0.78.zip",
+        "sha256": "db54e42df8f300d2ab9e3d4b02746af7612abac2717f260b7b4a87918ec9c072",
+        "file_size": 122202,
         "architecture": "universal"
       }
     ],
-    "mirror_release_tag": "brene-v0.0.77",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/brene-v0.0.77"
+    "mirror_release_tag": "brene-v0.0.78",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/brene-v0.0.78"
   },
   "hma-oss": {
     "source_repository": "frknkrc44/HMA-OSS",
@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-13T12:01:57.480018+00:00",
+    "synced_at": "2026-12-14T07:25:33.568251+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
