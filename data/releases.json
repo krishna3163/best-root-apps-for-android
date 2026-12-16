@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-16T05:38:52.515572+00:00",
+    "synced_at": "2026-12-16T16:47:40.649151+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
@@ -608,22 +608,22 @@
   },
   "play-integrity-fix-inject": {
     "source_repository": "KOWX712/PlayIntegrityFix",
-    "source_release_id": 413890831,
-    "source_tag": "v4.9-inject-s",
-    "source_published_at": "2026-10-15T14:11:46Z",
-    "synced_at": "2026-10-15T16:28:20.606856+00:00",
+    "source_release_id": 484332049,
+    "source_tag": "v4.10-inject-s",
+    "source_published_at": "2026-12-16T05:57:44Z",
+    "synced_at": "2026-12-16T16:47:46.265454+00:00",
     "assets": [
       {
-        "source_asset_id": 644077088,
-        "filename": "PlayIntegrityFix_v4.9-inject-s.zip",
-        "original_filename": "PlayIntegrityFix_v4.9-inject-s.zip",
-        "sha256": "bc7a9d92638a6bd90a41b70d3aaf86bc549dd8d3a1e5e901b315a6c425852697",
-        "file_size": 692511,
+        "source_asset_id": 888931206,
+        "filename": "PlayIntegrityFix_v4.10-inject-s.zip",
+        "original_filename": "PlayIntegrityFix_v4.10-inject-s.zip",
+        "sha256": "b09329b77d10316b3b07005c0f2c4873625433bb5a3cb70e8fa792b0ffb1a92f",
+        "file_size": 700760,
         "architecture": "universal"
       }
     ],
-    "mirror_release_tag": "play-integrity-fix-inject-v4.9-inject-s",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/play-integrity-fix-inject-v4.9-inject-s"
+    "mirror_release_tag": "play-integrity-fix-inject-v4.10-inject-s",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/play-integrity-fix-inject-v4.10-inject-s"
   },
   "play-integrity-fork-pif": {
     "source_repository": "osm0sis/PlayIntegrityFork",
