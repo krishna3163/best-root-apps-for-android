@@ -77,22 +77,22 @@
   },
   "folkpatch": {
     "source_repository": "LyraVoid/FolkPatch",
-    "source_release_id": 467959767,
-    "source_tag": "115465",
-    "source_published_at": "2026-12-03T15:37:58Z",
-    "synced_at": "2026-12-04T07:35:11.834454+00:00",
+    "source_release_id": 489245172,
+    "source_tag": "115477",
+    "source_published_at": "2026-12-19T16:25:51Z",
+    "synced_at": "2026-12-19T16:38:02.023893+00:00",
     "assets": [
       {
-        "source_asset_id": 827816956,
-        "filename": "FolkPatch_115465_c458d7e1_on_main-release.apk",
-        "original_filename": "FolkPatch_115465_c458d7e1_on_main-release.apk",
-        "sha256": "7e9ed128ba9617b6cb50498832d15733cb87df3023eab6b6919830307e7be259",
-        "file_size": 18826498,
+        "source_asset_id": 906727228,
+        "filename": "FolkPatch_115477_fc57939e_on_main-release.apk",
+        "original_filename": "FolkPatch_115477_fc57939e_on_main-release.apk",
+        "sha256": "cd750786cd40758cadf6e776a17123a9d0431008a67569ca6241b21734112e58",
+        "file_size": 18889300,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "folkpatch-115465",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/folkpatch-115465"
+    "mirror_release_tag": "folkpatch-115477",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/folkpatch-115477"
   },
   "kernelsu-next": {
     "source_repository": "KernelSU-Next/KernelSU-Next",
@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-19T11:36:27.822725+00:00",
+    "synced_at": "2026-12-19T16:38:33.739642+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
@@ -1117,5 +1117,96 @@
     ],
     "mirror_release_tag": "secure-element-access-v0.0.3",
     "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/secure-element-access-v0.0.3"
+  },
+  "resukisu": {
+    "source_repository": "ReSukiSU/ReSukiSU",
+    "source_release_id": 489197972,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-19T15:24:29Z",
+    "synced_at": "2026-12-19T16:38:28.789674+00:00",
+    "assets": [
+      {
+        "source_asset_id": 906506056,
+        "filename": "BakaSU_v1.0.0_35341-arm64-v8a-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-arm64-v8a-release.apk",
+        "sha256": "5c6bcda2f965bdefbdbb80ed4e9ebe0999c8619985beef4aee1c37bc4932a8da",
+        "file_size": 11162056,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 906506058,
+        "filename": "BakaSU_v1.0.0_35341-armeabi-v7a-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-armeabi-v7a-release.apk",
+        "sha256": "19052cc508227f4da8f05474cc3e7b4f2f6940e746d86dbb43be9953b92e30c3",
+        "file_size": 10629586,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 906506060,
+        "filename": "BakaSU_v1.0.0_35341-riscv64-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-riscv64-release.apk",
+        "sha256": "99e2be89aaf71b25d9f3bb81d63c17253ebdbbb4e3c6c260de6474ea084c0891",
+        "file_size": 9474320,
+        "architecture": "riscv64"
+      },
+      {
+        "source_asset_id": 906506064,
+        "filename": "BakaSU_v1.0.0_35341-universal-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-universal-release.apk",
+        "sha256": "2822ee1a5d7dcd99edcd48be2adfb242ce7fc0782381e43567ad2e741c4b8f2a",
+        "file_size": 22513068,
+        "architecture": "arm64-v8a, armeabi-v7a, riscv64, x86_64"
+      },
+      {
+        "source_asset_id": 906506057,
+        "filename": "BakaSU_v1.0.0_35341-wear-arm64-v8a-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-wear-arm64-v8a-release.apk",
+        "sha256": "f2c0e17b8719bd4f7f48b68fb4e3899cfcece94135099b73fd0aca0c9cd530bb",
+        "file_size": 9812230,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 906506063,
+        "filename": "BakaSU_v1.0.0_35341-wear-armeabi-v7a-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-wear-armeabi-v7a-release.apk",
+        "sha256": "898cb340d3ed54637f7c49a79bca2e1d902a46229fd4cc6e2b874576674c6ff7",
+        "file_size": 9279760,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 906506059,
+        "filename": "BakaSU_v1.0.0_35341-wear-riscv64-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-wear-riscv64-release.apk",
+        "sha256": "5036f8945a7831f15c8aefdc90f738d6ebe6eddaf46e8cc656121dd15bfa89c0",
+        "file_size": 8128590,
+        "architecture": "riscv64"
+      },
+      {
+        "source_asset_id": 906506066,
+        "filename": "BakaSU_v1.0.0_35341-wear-universal-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-wear-universal-release.apk",
+        "sha256": "1f73aabc5c2e63821436bb5ea4422c263233365ef3d31204e837e83bc09d858d",
+        "file_size": 21163242,
+        "architecture": "arm64-v8a, armeabi-v7a, riscv64, x86_64"
+      },
+      {
+        "source_asset_id": 906506065,
+        "filename": "BakaSU_v1.0.0_35341-wear-x86_64-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-wear-x86_64-release.apk",
+        "sha256": "175c90ef9b760c7c98ed75361090c2d4faedf71ef52956251a8d26d3b0197ffb",
+        "file_size": 9468151,
+        "architecture": "x86_64"
+      },
+      {
+        "source_asset_id": 906506062,
+        "filename": "BakaSU_v1.0.0_35341-x86_64-release.apk",
+        "original_filename": "BakaSU_v1.0.0_35341-x86_64-release.apk",
+        "sha256": "4bf6431c128b5cfee6df80bb5c1c71109ff4a8832f9321fbd26b01be4db24416",
+        "file_size": 10817977,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "resukisu-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/resukisu-v1.0.0"
   }
 }
