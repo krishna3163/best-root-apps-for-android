@@ -77,22 +77,22 @@
   },
   "folkpatch": {
     "source_repository": "LyraVoid/FolkPatch",
-    "source_release_id": 489245172,
-    "source_tag": "115477",
-    "source_published_at": "2026-12-19T16:25:51Z",
-    "synced_at": "2026-12-19T16:38:02.023893+00:00",
+    "source_release_id": 489258760,
+    "source_tag": "115478",
+    "source_published_at": "2026-12-19T16:42:56Z",
+    "synced_at": "2026-12-19T20:57:00.059909+00:00",
     "assets": [
       {
-        "source_asset_id": 906727228,
-        "filename": "FolkPatch_115477_fc57939e_on_main-release.apk",
-        "original_filename": "FolkPatch_115477_fc57939e_on_main-release.apk",
-        "sha256": "cd750786cd40758cadf6e776a17123a9d0431008a67569ca6241b21734112e58",
-        "file_size": 18889300,
+        "source_asset_id": 906794920,
+        "filename": "FolkPatch_115478_93ffffc9_on_main-release.apk",
+        "original_filename": "FolkPatch_115478_93ffffc9_on_main-release.apk",
+        "sha256": "133b5abf92bf894f1cb51e3158e7472a5041080ba8397fa13b3547fc3c4d995d",
+        "file_size": 18889252,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "folkpatch-115477",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/folkpatch-115477"
+    "mirror_release_tag": "folkpatch-115478",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/folkpatch-115478"
   },
   "kernelsu-next": {
     "source_repository": "KernelSU-Next/KernelSU-Next",
@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-19T16:38:33.739642+00:00",
+    "synced_at": "2026-12-19T20:57:07.108032+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
