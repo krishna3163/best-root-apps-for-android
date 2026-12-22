@@ -402,22 +402,22 @@
   },
   "brene": {
     "source_repository": "rrr333nnn333/BRENE",
-    "source_release_id": 481056032,
-    "source_tag": "v0.0.78",
-    "source_published_at": "2026-12-14T03:13:20Z",
-    "synced_at": "2026-12-14T07:25:32.220167+00:00",
+    "source_release_id": 491351624,
+    "source_tag": "v0.0.79",
+    "source_published_at": "2026-12-21T14:37:10Z",
+    "synced_at": "2026-12-22T00:08:35.192545+00:00",
     "assets": [
       {
-        "source_asset_id": 877577811,
-        "filename": "BRENE-v0.0.78.zip",
-        "original_filename": "BRENE-v0.0.78.zip",
-        "sha256": "db54e42df8f300d2ab9e3d4b02746af7612abac2717f260b7b4a87918ec9c072",
-        "file_size": 122202,
+        "source_asset_id": 916286264,
+        "filename": "BRENE-v0.0.79.zip",
+        "original_filename": "BRENE-v0.0.79.zip",
+        "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc",
+        "file_size": 122813,
         "architecture": "universal"
       }
     ],
-    "mirror_release_tag": "brene-v0.0.78",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/brene-v0.0.78"
+    "mirror_release_tag": "brene-v0.0.79",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/brene-v0.0.79"
   },
   "hma-oss": {
     "source_repository": "frknkrc44/HMA-OSS",
@@ -462,7 +462,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-21T14:28:43.723211+00:00",
+    "synced_at": "2026-12-22T00:08:36.583143+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
