@@ -269,22 +269,30 @@
   },
   "meta-hybrid-mount": {
     "source_repository": "YuzakiKokuban/meta-hybrid_mount",
-    "source_release_id": 445252757,
-    "source_tag": "v6.2.6",
-    "source_published_at": "2026-11-14T11:39:33Z",
-    "synced_at": "2026-11-14T13:05:40.546533+00:00",
+    "source_release_id": 495394661,
+    "source_tag": "v6.3.0",
+    "source_published_at": "2026-12-23T23:51:16Z",
+    "synced_at": "2026-12-24T05:11:44.788228+00:00",
     "assets": [
       {
-        "source_asset_id": 747305675,
-        "filename": "Hybrid-Mount-6.2.6-2168.zip",
-        "original_filename": "Hybrid-Mount-6.2.6-2168.zip",
-        "sha256": "c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172",
-        "file_size": 5453903,
+        "source_asset_id": 931189653,
+        "filename": "Hybrid-Mount-6.3.0-2209.zip",
+        "original_filename": "Hybrid-Mount-6.3.0-2209.zip",
+        "sha256": "44273b05dc8ee4cbc09e5722f300141778edc95d74412b139f0c742892c57367",
+        "file_size": 6750144,
+        "architecture": "universal"
+      },
+      {
+        "source_asset_id": 931189652,
+        "filename": "Hybrid-Mount_Wear-6.3.0-2209.zip",
+        "original_filename": "Hybrid-Mount_Wear-6.3.0-2209.zip",
+        "sha256": "9c02deb86fdfb0bbb603a03e00ddbd1e9bc34f46ebc6797146116b3856067ceb",
+        "file_size": 5200315,
         "architecture": "universal"
       }
     ],
-    "mirror_release_tag": "meta-hybrid-mount-v6.2.6",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/meta-hybrid-mount-v6.2.6"
+    "mirror_release_tag": "meta-hybrid-mount-v6.3.0",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/meta-hybrid-mount-v6.3.0"
   },
   "meta-mm": {
     "source_repository": "KernelSU-Modules-Repo/meta-mm",
@@ -462,7 +470,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-23T22:38:37.111967+00:00",
+    "synced_at": "2026-12-24T05:11:48.113016+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
