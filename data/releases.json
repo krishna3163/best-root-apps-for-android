@@ -470,7 +470,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-25T13:12:49.536462+00:00",
+    "synced_at": "2026-12-25T22:32:30.321710+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
@@ -863,22 +863,22 @@
   },
   "yetanotherbootloopprotector": {
     "source_repository": "Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
-    "source_release_id": 305959968,
-    "source_tag": "v8.138-6537c16",
-    "source_published_at": "2026-04-07T07:26:46Z",
-    "synced_at": "2026-08-22T12:43:06.207324+00:00",
+    "source_release_id": 497604235,
+    "source_tag": "v8.152-35f37db",
+    "source_published_at": "2026-12-25T18:26:56Z",
+    "synced_at": "2026-12-25T22:32:37.934862+00:00",
     "assets": [
       {
-        "source_asset_id": 390621670,
-        "filename": "YetAnotherBootloopProtector-138-v8.138-6537c16.zip",
-        "original_filename": "YetAnotherBootloopProtector-138-v8.138-6537c16.zip",
-        "sha256": "eafc135bd9a9f7e0bc1b5f7859d4d558c1f7395ce2f7c83ae8500da7caddbf2d",
-        "file_size": 55023,
+        "source_asset_id": 942101353,
+        "filename": "YetAnotherBootloopProtector-152-v8.152-35f37db.zip",
+        "original_filename": "YetAnotherBootloopProtector-152-v8.152-35f37db.zip",
+        "sha256": "f90302da153ee8880cc7a667aed9c48b86416e2eb1960da4161527f5a8e1877c",
+        "file_size": 56060,
         "architecture": "universal"
       }
     ],
-    "mirror_release_tag": "yetanotherbootloopprotector-v8.138-6537c16",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/yetanotherbootloopprotector-v8.138-6537c16"
+    "mirror_release_tag": "yetanotherbootloopprotector-v8.152-35f37db",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/yetanotherbootloopprotector-v8.152-35f37db"
   },
   "android-native-root-detector": {
     "source_repository": "reveny/Android-Native-Root-Detector",
