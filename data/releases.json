@@ -353,22 +353,22 @@
   },
   "zygisk-next": {
     "source_repository": "Dr-TSNG/ZygiskNext",
-    "source_release_id": 437695261,
-    "source_tag": "v1.5.3",
-    "source_published_at": "2026-11-07T16:32:11Z",
-    "synced_at": "2026-11-07T21:31:20.788306+00:00",
+    "source_release_id": 502215823,
+    "source_tag": "v1.5.4",
+    "source_published_at": "2026-12-29T10:26:31Z",
+    "synced_at": "2026-12-29T14:40:17.124702+00:00",
     "assets": [
       {
-        "source_asset_id": 721250705,
-        "filename": "Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-        "original_filename": "Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-        "sha256": "186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
-        "file_size": 6638473,
+        "source_asset_id": 964388677,
+        "filename": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+        "original_filename": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+        "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+        "file_size": 7203196,
         "architecture": "arm64-v8a, armeabi-v7a, riscv64, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "zygisk-next-v1.5.3",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/zygisk-next-v1.5.3"
+    "mirror_release_tag": "zygisk-next-v1.5.4",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/zygisk-next-v1.5.4"
   },
   "neozygisk": {
     "source_repository": "JingMatrix/NeoZygisk",
@@ -470,7 +470,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-29T01:32:38.832865+00:00",
+    "synced_at": "2026-12-29T14:40:19.501830+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
