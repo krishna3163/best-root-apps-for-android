@@ -96,30 +96,30 @@
   },
   "kernelsu-next": {
     "source_repository": "KernelSU-Next/KernelSU-Next",
-    "source_release_id": 412145623,
-    "source_tag": "v3.4.2",
-    "source_published_at": "2026-10-13T22:00:10Z",
-    "synced_at": "2026-10-13T22:22:23.602098+00:00",
+    "source_release_id": 505596164,
+    "source_tag": "v3.5.0",
+    "source_published_at": "2026-12-31T16:34:00Z",
+    "synced_at": "2026-12-31T23:14:21.382992+00:00",
     "assets": [
       {
-        "source_asset_id": 638398899,
-        "filename": "KernelSU_Next_v3.4.2-spoofed_33355-release.apk",
-        "original_filename": "KernelSU_Next_v3.4.2-spoofed_33355-release.apk",
-        "sha256": "e27ad21204e8f58a4268c41725de97341c62a2f4acca7fa4dda256e9d7863d01",
-        "file_size": 16684355,
+        "source_asset_id": 979136056,
+        "filename": "KernelSU_Next_v3.5.0-spoofed_33808-release.apk",
+        "original_filename": "KernelSU_Next_v3.5.0-spoofed_33808-release.apk",
+        "sha256": "1685207fba72e510e3a319ad855a41d9ea2322552db3ee095709c9811b7e15ca",
+        "file_size": 18385861,
         "architecture": "arm64-v8a, riscv64, x86_64"
       },
       {
-        "source_asset_id": 638398908,
-        "filename": "KernelSU_Next_v3.4.2_33355-release.apk",
-        "original_filename": "KernelSU_Next_v3.4.2_33355-release.apk",
-        "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
-        "file_size": 16682167,
+        "source_asset_id": 979136012,
+        "filename": "KernelSU_Next_v3.5.0_33808-release.apk",
+        "original_filename": "KernelSU_Next_v3.5.0_33808-release.apk",
+        "sha256": "ae396d421dc4c27dfa4d3947cf78c4f3e38587fc65f52d2a7d0179c618354b50",
+        "file_size": 18386653,
         "architecture": "arm64-v8a, riscv64, x86_64"
       }
     ],
-    "mirror_release_tag": "kernelsu-next-v3.4.2",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/kernelsu-next-v3.4.2"
+    "mirror_release_tag": "kernelsu-next-v3.5.0",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/kernelsu-next-v3.5.0"
   },
   "sukisu-ultra": {
     "source_repository": "SukiSU-Ultra/SukiSU-Ultra",
@@ -166,30 +166,30 @@
   },
   "mmrl": {
     "source_repository": "DerGoogler/MMRL",
-    "source_release_id": 480490242,
-    "source_tag": "v34412",
-    "source_published_at": "2026-12-13T14:22:14Z",
-    "synced_at": "2026-12-14T07:25:25.732809+00:00",
+    "source_release_id": 505745252,
+    "source_tag": "v34415",
+    "source_published_at": "2026-12-31T19:13:36Z",
+    "synced_at": "2026-12-31T23:14:36.643747+00:00",
     "assets": [
       {
-        "source_asset_id": 874922592,
-        "filename": "MMRL-v34412-release-official.apk",
-        "original_filename": "MMRL-v34412-release-official.apk",
-        "sha256": "d635cc3d92b03e710a9105ef6d80d9632b8965aaee181cfd5aa99390a9829441",
-        "file_size": 5351578,
+        "source_asset_id": 979771796,
+        "filename": "MMRL-v34415-release-official.apk",
+        "original_filename": "MMRL-v34415-release-official.apk",
+        "sha256": "d5447877c1ebe7f0b01fe54e49f5a004563fee9d34821a94758e4f9325e28aab",
+        "file_size": 5351694,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 874922708,
-        "filename": "MMRL-v34412-release-spoofed.apk",
-        "original_filename": "MMRL-v34412-release-spoofed.apk",
-        "sha256": "34bfc8f408e6030f7b66f49c81d4d09f5cc33b9fcfb63eb44d08c0ae934ead66",
-        "file_size": 5351722,
+        "source_asset_id": 979771981,
+        "filename": "MMRL-v34415-release-spoofed.apk",
+        "original_filename": "MMRL-v34415-release-spoofed.apk",
+        "sha256": "a2c13381674f7fc2297e8fe7da0f8b5fdc43cc78bcad50ab966e9d4dfccc302c",
+        "file_size": 5351858,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "mmrl-v34412",
-    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/mmrl-v34412"
+    "mirror_release_tag": "mmrl-v34415",
+    "mirror_release_url": "https://github.com/krishna3163/best-root-apps-for-android/releases/tag/mmrl-v34415"
   },
   "kpatch-next-module": {
     "source_repository": "KernelSU-Next/KPatch-Next-Module",
@@ -470,7 +470,7 @@
     "source_release_id": 359969440,
     "source_tag": "v1.5.2+_R28",
     "source_published_at": "2026-07-26T09:11:01Z",
-    "synced_at": "2026-12-31T13:59:24.258710+00:00",
+    "synced_at": "2026-12-31T23:14:41.691184+00:00",
     "assets": [
       {
         "source_asset_id": 490214327,
