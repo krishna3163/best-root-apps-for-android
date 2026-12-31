@@ -1,350 +1,350 @@
 {
   "magisk": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:40.109025+00:00",
+    "last_checked": "2026-12-31T13:59:14.613869+00:00",
     "latest_version": "v31.1",
     "last_synced": "2026-10-26T22:22:54.521792+00:00"
   },
   "app-manager": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:40.426705+00:00",
+    "last_checked": "2026-12-31T13:59:14.922822+00:00",
     "latest_version": "v4.1.1",
     "last_synced": "2026-09-04T15:53:54.940944+00:00"
   },
   "kernelsu": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:42.170754+00:00",
+    "last_checked": "2026-12-31T13:59:16.752079+00:00",
     "latest_version": "v3.3.2",
     "last_synced": "2026-12-12T21:43:11.210799+00:00"
   },
   "apatch": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:42.461633+00:00",
+    "last_checked": "2026-12-31T13:59:17.071969+00:00",
     "latest_version": "11307",
     "last_synced": "2026-12-09T20:06:47.288161+00:00"
   },
   "folkpatch": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:42.733394+00:00",
+    "last_checked": "2026-12-31T13:59:17.366413+00:00",
     "latest_version": "115478",
     "last_synced": "2026-12-19T20:57:00.059943+00:00"
   },
   "kernelsu-next": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:43.997983+00:00",
+    "last_checked": "2026-12-31T13:59:18.581816+00:00",
     "latest_version": "v3.4.2",
     "last_synced": "2026-10-13T22:22:23.602121+00:00"
   },
   "resukisu": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:44.399194+00:00",
+    "last_checked": "2026-12-31T13:59:18.982909+00:00",
     "latest_version": "v1.0.0",
     "last_synced": "2026-12-19T16:38:28.789706+00:00"
   },
   "sukisu-ultra": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:44.750489+00:00",
+    "last_checked": "2026-12-31T13:59:19.377649+00:00",
     "latest_version": "v3.0.0",
     "last_synced": "2026-11-17T15:37:30.356966+00:00"
   },
   "mmrl": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:45.218065+00:00",
+    "last_checked": "2026-12-31T13:59:19.835460+00:00",
     "latest_version": "v34412",
     "last_synced": "2026-12-14T07:25:25.732836+00:00"
   },
   "kpatch-next-module": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:45.419305+00:00",
+    "last_checked": "2026-12-31T13:59:20.038964+00:00",
     "latest_version": "v0.0.1",
     "last_synced": "2026-08-22T12:41:23.012960+00:00"
   },
   "magisk-manager-for-recovery-mode": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:45.694840+00:00",
+    "last_checked": "2026-12-31T13:59:20.274158+00:00",
     "latest_version": "2026.02.28",
     "last_synced": "2026-08-22T12:41:25.590906+00:00"
   },
   "meta-overlayfs": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:45.954727+00:00",
+    "last_checked": "2026-12-31T13:59:20.496869+00:00",
     "latest_version": "v1.3.1",
     "last_synced": "2026-08-22T12:41:28.107344+00:00"
   },
   "mountify": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:46.086679+00:00",
+    "last_checked": "2026-12-31T13:59:20.652273+00:00",
     "latest_version": "205",
     "last_synced": "2026-10-15T10:58:54.579454+00:00"
   },
   "meta-hybrid-mount": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:46.565369+00:00",
+    "last_checked": "2026-12-31T13:59:21.141049+00:00",
     "latest_version": "v6.3.0",
     "last_synced": "2026-12-24T05:11:44.788253+00:00"
   },
   "meta-mm": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:46.772283+00:00",
+    "last_checked": "2026-12-31T13:59:21.357529+00:00",
     "latest_version": "v1.0.1-sprout",
     "last_synced": "2026-08-22T12:41:38.853932+00:00"
   },
   "zeromount": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:46.994624+00:00",
+    "last_checked": "2026-12-31T13:59:21.589659+00:00",
     "latest_version": "v2.0.216-dev",
     "last_synced": "2026-08-22T12:41:44.446864+00:00"
   },
   "vector": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:47.271909+00:00",
+    "last_checked": "2026-12-31T13:59:21.826537+00:00",
     "latest_version": "v2.2",
     "last_synced": "2026-08-22T12:41:47.630764+00:00"
   },
   "zygisk-next": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:47.530903+00:00",
+    "last_checked": "2026-12-31T13:59:22.078962+00:00",
     "latest_version": "v1.5.4",
     "last_synced": "2026-12-29T14:40:17.124724+00:00"
   },
   "neozygisk": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:47.789129+00:00",
+    "last_checked": "2026-12-31T13:59:22.321944+00:00",
     "latest_version": "v2.4",
     "last_synced": "2026-08-22T12:41:53.595231+00:00"
   },
   "rezygisk": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:48.029355+00:00",
+    "last_checked": "2026-12-31T13:59:22.593338+00:00",
     "latest_version": "v1.0.0",
     "last_synced": "2026-08-22T12:41:56.276384+00:00"
   },
   "brene": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:48.291300+00:00",
+    "last_checked": "2026-12-31T13:59:22.885705+00:00",
     "latest_version": "v0.0.79",
     "last_synced": "2026-12-22T00:08:35.192574+00:00"
   },
   "hma-oss": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:48.587845+00:00",
+    "last_checked": "2026-12-31T13:59:23.263682+00:00",
     "latest_version": "oss-179",
     "last_synced": "2026-12-12T05:19:23.209835+00:00"
   },
   "teesimulator": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:48.806119+00:00",
+    "last_checked": "2026-12-31T13:59:23.515750+00:00",
     "latest_version": "v4.0",
     "last_synced": "2026-08-22T12:42:05.907194+00:00"
   },
   "susfs-for-kernelsu": {
     "status": "synced",
-    "last_checked": "2026-12-31T05:21:49.421060+00:00",
+    "last_checked": "2026-12-31T13:59:24.258728+00:00",
     "latest_version": "v1.5.2+_R28",
-    "last_synced": "2026-12-31T05:21:49.421060+00:00"
+    "last_synced": "2026-12-31T13:59:24.258728+00:00"
   },
   "always-strong": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:49.512805+00:00",
+    "last_checked": "2026-12-31T13:59:24.380499+00:00",
     "latest_version": "v1.0.5",
     "last_synced": "2026-10-16T20:36:41.697030+00:00"
   },
   "dirtysepolicy-bypass": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:49.713313+00:00",
+    "last_checked": "2026-12-31T13:59:24.623259+00:00",
     "latest_version": "v3.0.0",
     "last_synced": "2026-08-22T12:42:15.498314+00:00"
   },
   "hide-my-applist": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:50.002519+00:00",
+    "last_checked": "2026-12-31T13:59:24.984940+00:00",
     "latest_version": "v3.8.3",
     "last_synced": "2026-08-22T12:42:18.435219+00:00"
   },
   "komodo-build-props": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:50.294214+00:00",
+    "last_checked": "2026-12-31T13:59:25.253148+00:00",
     "latest_version": "v26.1218",
     "last_synced": "2026-12-18T12:07:28.356044+00:00"
   },
   "nohello": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:50.555987+00:00",
+    "last_checked": "2026-12-31T13:59:25.495383+00:00",
     "latest_version": "0.0.7",
     "last_synced": "2026-08-22T12:42:23.604751+00:00"
   },
   "ohmykeymint": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:50.768938+00:00",
+    "last_checked": "2026-12-31T13:59:25.770590+00:00",
     "latest_version": "1.3.0-7742865",
     "last_synced": "2026-11-22T14:12:46.928462+00:00"
   },
   "play-integrity-fix-inject": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:51.057131+00:00",
+    "last_checked": "2026-12-31T13:59:25.976989+00:00",
     "latest_version": "v4.10-inject-s",
     "last_synced": "2026-12-16T16:47:46.265482+00:00"
   },
   "play-integrity-fork-pif": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:51.285422+00:00",
+    "last_checked": "2026-12-31T13:59:26.195712+00:00",
     "latest_version": "v19",
     "last_synced": "2026-11-03T13:45:33.412272+00:00"
   },
   "playcurlnext": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:51.564989+00:00",
+    "last_checked": "2026-12-31T13:59:26.491303+00:00",
     "latest_version": "v1.19",
     "last_synced": "2026-08-22T12:42:35.413993+00:00"
   },
   "rezygisk-s-treat-wheel": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:51.794815+00:00",
+    "last_checked": "2026-12-31T13:59:26.708799+00:00",
     "latest_version": "0.0.11",
     "last_synced": "2026-09-21T21:46:29.235678+00:00"
   },
   "sensitive-props": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:51.938795+00:00"
+    "last_checked": "2026-12-31T13:59:26.924289+00:00"
   },
   "specter": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:52.246925+00:00",
+    "last_checked": "2026-12-31T13:59:27.270096+00:00",
     "latest_version": "v2.0.0",
     "last_synced": "2026-11-10T14:28:42.300973+00:00"
   },
   "teesimulator-rs": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:52.536235+00:00",
+    "last_checked": "2026-12-31T13:59:27.588862+00:00",
     "latest_version": "v6.0.1-282",
     "last_synced": "2026-08-22T12:42:43.754627+00:00"
   },
   "tricky-addon-update-target-list": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:52.802784+00:00",
+    "last_checked": "2026-12-31T13:59:27.899789+00:00",
     "latest_version": "v4.4",
     "last_synced": "2026-08-22T12:42:46.778808+00:00"
   },
   "trickystore": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:53.022234+00:00",
+    "last_checked": "2026-12-31T13:59:28.153396+00:00",
     "latest_version": "1.4.1",
     "last_synced": "2026-08-22T12:42:49.725281+00:00"
   },
   "trickystore-oss": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:53.242452+00:00",
+    "last_checked": "2026-12-31T13:59:28.383513+00:00",
     "latest_version": "v3.1.0",
     "last_synced": "2026-08-26T01:21:01.556002+00:00"
   },
   "yurikey": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:53.607668+00:00",
+    "last_checked": "2026-12-31T13:59:28.854541+00:00",
     "latest_version": "v3.0.6",
     "last_synced": "2026-08-22T12:42:55.704984+00:00"
   },
   "zygisk-assistant": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:53.864825+00:00",
+    "last_checked": "2026-12-31T13:59:29.102749+00:00",
     "latest_version": "v2.1.4",
     "last_synced": "2026-08-22T12:42:58.339281+00:00"
   },
   "anti-bootloop": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:54.081115+00:00",
+    "last_checked": "2026-12-31T13:59:29.345063+00:00",
     "latest_version": "v1.3.4",
     "last_synced": "2026-08-22T12:43:00.860483+00:00"
   },
   "ashrexcue-bootloop-protector": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:54.330299+00:00",
+    "last_checked": "2026-12-31T13:59:29.622627+00:00",
     "latest_version": "v10.1",
     "last_synced": "2026-11-05T14:10:04.852724+00:00"
   },
   "yetanotherbootloopprotector": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:54.545837+00:00",
+    "last_checked": "2026-12-31T13:59:29.916492+00:00",
     "latest_version": "v8.152-35f37db",
     "last_synced": "2026-12-25T22:32:37.934890+00:00"
   },
   "android-native-root-detector": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:54.755251+00:00",
+    "last_checked": "2026-12-31T13:59:30.210631+00:00",
     "latest_version": "v7.7.0",
     "last_synced": "2026-08-22T12:43:09.596799+00:00"
   },
   "duck-detector-fork": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:54.944168+00:00"
+    "last_checked": "2026-12-31T13:59:30.425989+00:00"
   },
   "duck-detector": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:55.256665+00:00"
+    "last_checked": "2026-12-31T13:59:30.736051+00:00"
   },
   "magiskdetection": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:55.423242+00:00"
+    "last_checked": "2026-12-31T13:59:30.930574+00:00"
   },
   "pif-detector": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:55.802656+00:00",
+    "last_checked": "2026-12-31T13:59:31.205340+00:00",
     "latest_version": "v3.4"
   },
   "play-integrity-alert": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:55.996232+00:00",
+    "last_checked": "2026-12-31T13:59:31.454704+00:00",
     "latest_version": "v1.0.9",
     "last_synced": "2026-08-22T12:43:13.707470+00:00"
   },
   "play-integrity-api-checker": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:56.131275+00:00"
+    "last_checked": "2026-12-31T13:59:31.632100+00:00"
   },
   "securify": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:56.362206+00:00",
+    "last_checked": "2026-12-31T13:59:31.879739+00:00",
     "latest_version": "v2.1.0",
     "last_synced": "2026-12-10T13:25:30.652710+00:00"
   },
   "cromite-systemwebview": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:56.553923+00:00",
+    "last_checked": "2026-12-31T13:59:32.070399+00:00",
     "latest_version": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
     "last_synced": "2026-09-16T10:59:17.769732+00:00"
   },
   "disable-low-ram-flag": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:56.775490+00:00",
+    "last_checked": "2026-12-31T13:59:32.270979+00:00",
     "latest_version": "1.0",
     "last_synced": "2026-08-22T12:43:32.837210+00:00"
   },
   "hyperos-accessibility-fix": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:57.128696+00:00",
+    "last_checked": "2026-12-31T13:59:32.691329+00:00",
     "latest_version": "1.0.6",
     "last_synced": "2026-11-21T14:28:35.912014+00:00"
   },
   "hyperos-security-center": {
     "status": "no-apk",
-    "last_checked": "2026-12-31T05:21:57.245277+00:00",
+    "last_checked": "2026-12-31T13:59:32.829171+00:00",
     "latest_version": "V8",
     "last_synced": "2026-11-24T08:49:28.067970+00:00"
   },
   "multi-userui-enabler": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:57.487568+00:00",
+    "last_checked": "2026-12-31T13:59:33.061101+00:00",
     "latest_version": "v1.0",
     "last_synced": "2026-08-22T12:43:47.151800+00:00"
   },
   "noogle-magisk": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:57.742549+00:00",
+    "last_checked": "2026-12-31T13:59:33.414618+00:00",
     "latest_version": "v2026.11.13",
     "last_synced": "2026-11-13T05:30:30.440432+00:00"
   },
   "secure-element-access": {
     "status": "no-update",
-    "last_checked": "2026-12-31T05:21:57.944323+00:00",
+    "last_checked": "2026-12-31T13:59:33.671725+00:00",
     "latest_version": "v0.0.3",
     "last_synced": "2026-08-22T12:43:55.700238+00:00"
   }
